@@ -1,0 +1,35 @@
+root = true
+
+[*]
+end_of_line = LF
+charset = utf-8
+
+[*.fish]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+[*.sh]
+charset = utf-8
+indent_style = space
+indent_size = 2
+
+[*.zsh]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+[vimrc]
+charset = utf-8
+indent_style = space
+indent_size = 2
+
+[*.vim]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+[*.json]
+charset = utf-8
+indent_style = space
+indent_size = 2
