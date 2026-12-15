@@ -25,6 +25,9 @@ zinit light-mode for \
 zinit ice pick"async.zsh" src"pure.zsh" # with zsh-async library that's bundled with it.
 zinit light sindresorhus/pure
 
+zinit light zsh-users/zsh-autosuggestions
+zinit light zsh-users/zsh-completions
+
 zinit load zdharma-continuum/history-search-multi-word
 zstyle :plugin:history-search-multi-word reset-prompt-protect 1
 
