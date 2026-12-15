@@ -3,7 +3,7 @@ alias cc='better-commits'
 alias bb='better-branch'
 alias k='kubectl'
 alias ee='notepad++.exe'
-alias ll='ls -l --color'
+alias ll='ls -l -a --color'
 
 # git aliases
 alias develop='git checkout develop'
