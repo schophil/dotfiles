@@ -16,5 +16,5 @@ emerging-Block-IPs.txt
 /vim/.vim/doc
 
 # zsh
-/zsh/local.zsh
+/zsh/.config/zsh/local.zsh
 
