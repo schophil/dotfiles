@@ -1,0 +1,20 @@
+# vim backup files
+*.*~
+*~
+*.swp
+emerging-Block-IPs.txt
+
+# macOS stuff
+.DS_Store
+
+# vim
+/vim/.vim/.netrwhist
+/vim/.vim/.netrwhist
+/vim/.vim/autoload
+/vim/.vim/bundle
+/vim/.vim/plugged
+/vim/.vim/doc
+
+# zsh
+/zsh/local.zsh
+
