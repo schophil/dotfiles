@@ -4,6 +4,7 @@ alias bb='better-branch'
 alias k='kubectl'
 alias ee='notepad++.exe'
 alias ll='ls -l -a --color'
+alias myip='curl -4 https://ifconfig.me'
 
 # git aliases
 alias develop='git checkout develop'
